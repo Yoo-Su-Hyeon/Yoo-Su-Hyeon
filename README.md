@@ -1,7 +1,7 @@
 
 <!-- 하늘색 프로필 배너 -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rounded&color=A8D8F0&height=160&text=Suhyeon%27s%20GitHub&fontColor=FFFFFF&fontSize=45&fontAlignY=50" width="80%" />
+  <img src="https://capsule-render.vercel.app/api?type=rounded&color=A8D8F0&height=160&text=Suhyeon%27s%20GitHub&fontColor=FFFFFF&fontSize=45&fontAlignY=50" width="100%" />
 </div>
 
 <br>
@@ -10,7 +10,6 @@
 <div align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=75BCE8&center=true&vCenter=true&width=500&lines=Hello%2C+I%27m+Suhyeon!;Backend+Developer;Learning+and+Building+Every+Day" />
 </div>
-
 
 
 <h2>🛠 Tech Stack</h2>
