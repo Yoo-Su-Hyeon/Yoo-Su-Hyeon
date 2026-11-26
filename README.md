@@ -12,4 +12,5 @@
 
 <h3>DevOps & Tools</h3>
 <img src="https://skillicons.dev/icons?i=docker" />
+<img src="https://skillicons.dev/icons?i=docker,gcp,aws" />
 
