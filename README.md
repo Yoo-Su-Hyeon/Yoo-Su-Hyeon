@@ -1,7 +1,7 @@
 
 <!-- 하늘색 프로필 배너 -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rounded&color=A8D8F0&height=160&text=Suhyeon%27s%20GitHub&fontColor=FFFFFF&fontSize=45&fontAlignY=50" width="100%" />
+type=rounded&color=A8D8F0&height=160&text=Suhyeon%27s%20GitHub&fontColor=FFFFFF&fontSize=45&fontAlignY=50" width="100%" />
 </div>
 
 <br>
