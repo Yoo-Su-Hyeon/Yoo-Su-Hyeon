@@ -10,6 +10,6 @@
 <h3>Backend</h3>
 <img src="https://skillicons.dev/icons?i=django,spring" />
 
-<h3>DevOps & Tools</h3>
+<h3>Cloud & DevOps</h3>
 <img src="https://skillicons.dev/icons?i=docker,gcp,aws" />
 
